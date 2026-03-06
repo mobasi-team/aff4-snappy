@@ -37,7 +37,7 @@
 #define THIRD_PARTY_SNAPPY_OPENSOURCE_SNAPPY_STUBS_PUBLIC_H_
 
 
-#include "stdint.h"
+#include "pstdint.h"
 
 #if 1
 #include <stddef.h>

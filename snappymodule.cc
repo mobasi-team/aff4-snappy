@@ -25,6 +25,7 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 */
+#define PY_SSIZE_T_CLEAN
 #include "Python.h"
 #include <string.h>
 #include <stdio.h>
@@ -92,7 +93,7 @@ static PyObject *
 snappy__compress(PyObject *self, PyObject *args)
 {
     const char * input;
-    int input_size;
+    Py_ssize_t input_size;
     size_t compressed_size, actual_size;
     PyObject * result;
     snappy_status status;
@@ -131,7 +132,7 @@ static PyObject *
 snappy__uncompress(PyObject *self, PyObject *args)
 {
     const char * compressed;
-    int comp_size;
+    Py_ssize_t comp_size;
     size_t uncomp_size, actual_size;
     PyObject * result;
     snappy_status status;
@@ -171,7 +172,7 @@ static PyObject *
 snappy__is_valid_compressed_buffer(PyObject *self, PyObject *args)
 {
     const char * compressed;
-    int comp_size;
+    Py_ssize_t comp_size;
     snappy_status status;
 
 #if PY_MAJOR_VERSION >=3
@@ -191,7 +192,7 @@ static PyObject *
 snappy__crc32c(PyObject *self, PyObject *args)
 {
     const unsigned char * input;
-    int input_size;
+    Py_ssize_t input_size;
 
 #if PY_MAJOR_VERSION >= 3
     if (!PyArg_ParseTuple(args, "y#", &input, &input_size))

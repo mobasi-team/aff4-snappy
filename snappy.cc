@@ -31,7 +31,7 @@
 #include "snappy-sinksource.h"
 
 #if defined(_MSC_VER)
-#include "stdint.h"
+#include "pstdint.h"
 #else
 #include <stdint.h>
 #endif

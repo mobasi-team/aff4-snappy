@@ -15,7 +15,7 @@
  *****************************************************************************/
 #include "crc32c.h"     /* include the header file generated with pycrc */
 #include <stdlib.h>
-#include "stdint.h"
+#include "pstdint.h"
 
 /**
  * Static table used for the table_driven implementation.

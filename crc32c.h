@@ -17,7 +17,7 @@
 #define __CRC32C_H__
 
 #include <stdlib.h>
-#include "stdint.h"
+#include "pstdint.h"
 
 #ifdef __cplusplus
 extern "C" {
